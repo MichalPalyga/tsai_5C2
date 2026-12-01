@@ -6,13 +6,13 @@ let kolor = document.getElementById('jeden')
 let ksztalt = document.getElementById('dwa')
 let zdjecia = document.getElementById('zdjecia')
 
-    for (let i = 1; i <= 10; i++) {
-        const img = document.createElement('img')
-        img.src = i + '.jpg'
-        img.className = 'wzory'
-        img.title = i
-        zdjecia.appendChild(img)
-    }
+for (let i = 1; i <= 10; i++) {
+    const img = document.createElement('img')
+    img.src = i + '.jpg'
+    img.className = 'wzory'
+    img.title = i
+    zdjecia.appendChild(img)
+ }
 
 kolory.addEventListener('mouseover',()=>{
     jeden.style.display = 'block'
