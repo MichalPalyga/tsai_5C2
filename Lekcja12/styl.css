@@ -1,49 +1,68 @@
-*{
+* {
     font-family: "Trebuchet MS", sans-serif;
 }
-body{
+
+body {
     background-color: blanchedalmond;
     text-align: center;
 }
-aside{
+
+aside {
     width: 20%;
+    float: left;
 }
-aside img{
+
+aside img {
     width: 100%;
 }
-main{
+
+main {
     width: 80%;
+    float: left;
 }
-nav{
+
+nav {
     text-align: left;
     margin-left: 10%;
 }
-section{
+
+section {
     background-color: salmon;
     margin-left: 10%;
     padding: 10px;
     height: 250px;
 }
-#jeden{
+
+#jeden {
     display: block;
 }
-#dwa, #trzy{
+
+#dwa,
+#trzy {
     display: none;
 }
-button{
+
+button {
     width: 26%;
     color: white;
     border: none;
     font-size: 200%;
 }
-button:first-child{
+
+button:first-child {
     background-color: salmon;
 }
-button:not(:first-child){
+
+button:not(:first-child) {
     background-color: crimson;
 }
-.wzory{
+
+.wzory {
     width: 70px;
     margin: 5px;
     border-radius: 100%;
+}
+
+footer {
+    clear: both;
 }

@@ -16,18 +16,20 @@
             <h1>Twoje wymarzone paznokcie</h1>
         </header>
         <nav>
-            <button>Kolor</button>
-            <button>Kształt</button>
-            <button>Wzór</button>
+            <button id="kolory">Kolor</button>
+            <button id="ksztalty">Kształt</button>
+            <button id="wzory">Wzór</button>
         </nav>
         <section id="jeden">
             <h2>Kolor</h2>
             <img src="kolory.png" alt="kolory paznokci">
+            <br>
             <input type="color" name="kolor" id="kolor" value="#FF0000">
         </section>
         <section id="dwa">
             <h2>Kształt</h2>
             <img src="ksztalt.png" alt="Kształty paznokci">
+            <br>
             <select name="ksztalt" id="ksztalt">
                 <option value="migdal">migdał</option>
                 <option value="zaokraglony">zaokrąglony</option>
@@ -38,10 +40,11 @@
         </section>
         <section id="trzy">
             <h2>Wzór</h2>
+            <div id="zdjecia"></div>
             <input type="number" name="wzor" id="wzor" min="1" max="10">
         </section>
     </main>
-    <footer><p><em>Autor strony: 22</em></p></footer>
+    <footer><p>Autor strony: <em>22</em></p></footer>
 </body>
-
+<script src="script.js"></script>
 </html>
